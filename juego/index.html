@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persecución</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .controles {
+            padding: 10px;
+            text-align: center;
+        }
+
+        button {
+            background: #b51f2a;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #e13a45;
+        }
+
+        canvas {
+            display: block;
+            max-width: 100%;
+            height: auto !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="controles">
+
+        <button id="botonPausa" onclick="pausarJuego()">
+            PAUSAR
+        </button>
+
+        <button id="botonSonido" onclick="silenciarJuego()">
+            SILENCIAR
+        </button>
+
+    </div>
+
+    <script src="sketch.js"></script>
+
+</body>
+</html>
